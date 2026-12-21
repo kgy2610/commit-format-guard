@@ -1,0 +1,11 @@
+{
+  "name": "commit-format-guard-marketplace",
+  "owner": { "name": "가영" },
+  "plugins": [
+    {
+      "name": "commit-format-guard",
+      "source": "./commit-format-guard",
+      "description": "git commit 직전에 커밋 제목이 'type: 제목' 형식인지 검사하는 훅"
+    }
+  ]
+}
